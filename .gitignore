@@ -2,6 +2,8 @@
 !/.gitignore
 !/.nojekyll
 !/README.md
+!/README.zh-CN.md
+!/README.es.md
 !/index.html
 !/examples.html
 !/guide.html
